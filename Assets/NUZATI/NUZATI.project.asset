@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f183272568e6f94382e3b59c0de76cd, type: 3}
+  m_Name: NUZATI.project
+  m_EditorClassIdentifier: 
+  chapterDataList:
+  - chapterName: Boot
+    scenarioDir: {fileID: 102900000, guid: d6604c33df3665242a969f8eb8c6b425, type: 3}
+    excelList: []
+  scenarios: {fileID: 11400000, guid: f660c8c352c8f394d886bcdeb6906de1, type: 2}
+  enableCommentOutOnImport: 1
+  scenarioFileReaderSettings:
+  - {fileID: 11400000, guid: 72aa2c68bdcca264ca2d4608989148bc, type: 2}
+  - {fileID: 11400000, guid: 0e4ff68e328d6a94ea0f3af9c9cc0c1d, type: 2}
+  resourceDir: {fileID: 0}
+  checkExt: 0
+  customProjectSetting: {fileID: 11400000, guid: f955c030bbbe56d4e98eb45a93685012, type: 2}
+  customImportSpriteFolders:
+  - {fileID: 102900000, guid: 53dbd6e9b14bf2442b2781927a97469d, type: 3}
+  - {fileID: 102900000, guid: 18c442305e4afeb47a9fb9cf220f29f1, type: 3}
+  - {fileID: 102900000, guid: f34e82c4d3e590e4391f616c967b718f, type: 3}
+  - {fileID: 102900000, guid: 974e760d84e4f41489244f2d9cf28cc9, type: 3}
+  - {fileID: 102900000, guid: c8b0a1fae9a794340aacb51cb240c60f, type: 3}
+  customImportAudioFolders:
+  - {fileID: 102900000, guid: 20c0efa08f6ec2b4bba46930748de867, type: 3}
+  - {fileID: 102900000, guid: d28ca2e996d9c53438fc49c09f77b2b1, type: 3}
+  - {fileID: 102900000, guid: 4f5131fd40a7fc34abc026aa0177c89b, type: 3}
+  - {fileID: 102900000, guid: 08e3807348abe30439a233aeae0b6a3f, type: 3}
+  quickImportType: 0
+  parseFormula: 0
+  parseNumreic: 0
+  checkWhiteSpace: 1
+  checkWaitType: 0
+  checkWhiteSpaceEndOfCell: 1
+  checkTextCount: 1
+  checkTextCountAllLanguage: 0
+  autoImportType: 1
+  checkBlankRowCountOnImport: 1000
+  checkColumnCountOnImport: 500
