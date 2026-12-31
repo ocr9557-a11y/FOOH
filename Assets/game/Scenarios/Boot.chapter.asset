@@ -54,9 +54,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - 
       - 
       - L.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/lcute
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -70,9 +78,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - 
       - 
       - "L\u55E8.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/lcute
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -86,9 +102,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - 
       - 
       - "L\u5BB3\u7F9E.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/lcute
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -102,9 +126,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - 
       - 
       - "L\u9707\u9A5A.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/lcute
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -118,9 +150,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - 
       - 
       - "L\u601D\u8003.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/lcute
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -134,9 +174,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - 
       - 
       - j.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/jcute
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -150,9 +198,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - 
       - 
       - "j\u601D\u8003.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/jcute
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -166,9 +222,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - 
       - 
       - "j\u751F\u6C23.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/jcute
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -182,9 +246,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - 
       - 
       - "j\u5BB3\u7F9E.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/jcute
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -198,9 +270,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - 
       - 
       - "j\u9A5A\u8A1D.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/jcute
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -214,9 +294,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - 
       - 
       - e.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/ecute
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -230,9 +318,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - 
       - 
       - "e\u751F\u6C23.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/ecute
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -246,9 +342,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - 
       - 
       - "e\u601D\u8003.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/ecute
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -262,9 +366,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - 
       - 
       - "e\u5BB3\u7F9E.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/ecute
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -278,9 +390,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - 
       - 
       - "e\u9707\u9A5A.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/ecute
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -294,9 +414,17 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - 
       - 
       - k.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/kcute
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -310,15 +438,32 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .5
+      - 
       - 
       - S.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/scute
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 18
+      debugIndex: 18
+      strings:
+      - z
+      - "\u66C7\u6200\u66D6"
+      - "\u4E00\u822C"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/game/Scenarios/NUZATI.xls:Character
     type: 1
-    textLength: 415
+    textLength: 557
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 69402fa212f117a41a26f26f18eaa26b, type: 3}
   - rows:
@@ -404,9 +549,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - "\u4E94\u611B"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - .7
+      - 
+      - "\u4E94\u611B.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/game/Scenarios/NUZATI.xls:Texture
     type: 1
-    textLength: 152
+    textLength: 164
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 69402fa212f117a41a26f26f18eaa26b, type: 3}
   - rows:
@@ -453,7 +613,7 @@ MonoBehaviour:
       - "\u4E2D\u9593"
       - Character
       - 0
-      - -80
+      - -300
       - 200
       isEmpty: 0
       isCommentOut: 0
@@ -464,7 +624,7 @@ MonoBehaviour:
       - "\u5DE6\u908A"
       - Character
       - -300
-      - -80
+      - -300
       - 190
       isEmpty: 0
       isCommentOut: 0
@@ -475,14 +635,14 @@ MonoBehaviour:
       - "\u53F3\u908A"
       - Character
       - 300
-      - -80
+      - -300
       - 190
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/game/Scenarios/NUZATI.xls:Layer
     type: 1
-    textLength: 168
+    textLength: 171
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 69402fa212f117a41a26f26f18eaa26b, type: 3}
   - rows:
@@ -649,9 +809,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u5167\u5BB9\u6B4C"
+      - "\u5167\u5BB9\u6B4C"
+      - Bgm
+      - "\u5167\u5BB9\u6B4C.mp3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/game/Scenarios/NUZATI.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 53
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 69402fa212f117a41a26f26f18eaa26b, type: 3}
   - rows:
