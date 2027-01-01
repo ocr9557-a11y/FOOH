@@ -485,9 +485,18 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 20
+      debugIndex: 20
+      strings:
+      - ez
+      - "\u54F2,\u66D6"
+      - "\u4E00\u822C"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/game/Scenarios/NUZATI.xls:Character
     type: 1
-    textLength: 573
+    textLength: 580
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 69402fa212f117a41a26f26f18eaa26b, type: 3}
   - rows:
@@ -597,7 +606,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - .2
+      - .4
       - 
       - "Event/\u5C0F\u718A.png"
       isEmpty: 0
@@ -618,9 +627,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
+      - "\u624B\u6A5F"
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - .4
+      - 
+      - "Event/\u624B\u6A5F.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/game/Scenarios/NUZATI.xls:Texture
     type: 1
-    textLength: 202
+    textLength: 224
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 69402fa212f117a41a26f26f18eaa26b, type: 3}
   - rows:
