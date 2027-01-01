@@ -597,7 +597,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 
+      - .2
       - 
       - "Event/\u5C0F\u718A.png"
       isEmpty: 0
@@ -620,7 +620,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/game/Scenarios/NUZATI.xls:Texture
     type: 1
-    textLength: 200
+    textLength: 202
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 69402fa212f117a41a26f26f18eaa26b, type: 3}
   - rows:
